@@ -1,0 +1,26 @@
+# Maven build output
+target/
+*.class
+*.jar
+
+# NetBeans
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# IntelliJ / VSCode
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credenciales (¡nunca subir al repo!)
+# config.properties se sube con valores de ejemplo
